@@ -160,7 +160,7 @@ public:
     bool send4X() {
         if (vpwSpeed == 'A')
             return VPW::SEND_4X;
-        else if (vpwSpeed = '4')
+        else if (vpwSpeed == '4')
             return true;
         else
             return false;
